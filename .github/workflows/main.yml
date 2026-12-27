@@ -32,4 +32,6 @@ jobs:
         with:
           name: demonmod-forge-1.20.1-jar
           path: build/libs/*.jar
-          
+          - name: Build Mod JAR
+     working-directory: demonmod-github-autobuild
+     run: gradle build --no-daemon
